@@ -1,0 +1,11 @@
+main:
+  - title: "About"
+    url: /about/
+  - title: "Research"
+    url: /research/
+  - title: "Projects"
+    url: /projects/
+  - title: "Side quests"
+    url: /side-quests/
+  - title: "Reach Out"
+    url: https://rohankalbag.vercel.app/
